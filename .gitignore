@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Vector database & temporary datasets
+backend/chroma_db/
+backend/dataset/cars_active.csv
+
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
+backend/app/static/
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+
+# OS files
+.DS_Store
+Thumbs.db

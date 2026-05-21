@@ -1,0 +1,16 @@
+Car Name,Brand,Price,Top Speed,Performance,Comfort,Luxury,Mileage,Fuel Type,Horsepower
+BMW M4,BMW,140,250,9.0,7.0,8.0,10.0,Petrol,503
+Audi RS5,Audi,110,250,8.5,8.0,8.5,11.0,Petrol,444
+Tesla Model 3,Tesla,70,261,8.0,8.5,7.5,500.0,Electric,450
+Mercedes C-Class,Mercedes,65,240,7.0,9.0,9.0,15.0,Diesel,265
+Hyundai Verna,Hyundai,18,210,7.5,7.5,7.0,18.5,Petrol,158
+Tata Nexon EV,Tata,17,150,6.5,8.0,7.0,465.0,Electric,143
+Porsche 911 GT3,Porsche,270,318,10.0,6.0,8.5,8.0,Petrol,502
+Mahindra XUV700,Mahindra,25,190,7.5,9.0,7.5,13.0,Diesel,182
+Toyota Fortuner,Toyota,40,176,6.5,7.0,6.5,11.0,Diesel,201
+Honda City Hybrid,Honda,21,180,6.8,8.5,7.8,27.1,Hybrid,125
+Maruti Swift,Maruti,8,160,6.0,7.0,5.0,22.4,Petrol,88
+Kia EV6,Kia,61,260,8.5,8.8,8.5,528.0,Electric,320
+Lamborghini Urus,Lamborghini,420,305,9.8,8.8,9.5,8.0,Petrol,657
+Rolls-Royce Ghost,Rolls-Royce,750,250,8.5,10.0,10.0,6.5,Petrol,563
+Lexus ES,Lexus,63,180,7.0,9.5,9.0,22.5,Hybrid,215
